@@ -1,0 +1,24 @@
+Package: fortune
+Version: 1.0
+Filename: fortune.bas
+Size: 547
+Description: random programmer wisdom
+
+Package: dice
+Version: 1.0
+Filename: dice.bas
+Size: 186
+Description: roll two dice
+
+Package: prime
+Version: 1.0
+Filename: prime.bas
+Size: 234
+Description: primality tester with smallest factor
+
+Package: math
+Version: 1.0
+Filename: math.bas
+Size: 272
+Description: five-question times-table quiz
+
